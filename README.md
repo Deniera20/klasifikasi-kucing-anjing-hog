@@ -62,6 +62,10 @@ python main.py
 ```
 Output: `hasil_perbandingan_model.csv` dan model tersimpan (`model_*.pkl`).
 
+## Screenshot Hasil Program
+![Hasil training model](images/hasil-program-2.jpg)
+![Perbandingan model](images/hasil-program-3.jpg)
+
 ## Teknologi
 Python, OpenCV, scikit-image, scikit-learn, NumPy, Pandas, Joblib
 
